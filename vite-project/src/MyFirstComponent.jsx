@@ -24,11 +24,19 @@ export default function MyFirstComponent() {
       </h1>
 
       <h2 style={{ backgroundColor: "grey" }}>
-        {sayHello()} , i write this to test the component for
+        {sayHello()}, i write this to test the component for
       </h2>
-<h1 className={"active redBg"}>this is a test to stype in first components style or section </h1>
+
+      <h1 className={"active redBg"}>
+        this is a test to stype in first components style or section
+      </h1>
+
       <h3>{person.name}</h3>
-<h1 className={person.name=="sousou"? "redBg" :"greenBg" }>Check Name</h1>
+
+      <h1 className={person.name == "sousou" ? "redBg" : "greenBg"}>
+        Check Name
+      </h1>
+
       <h4>
         {person.age} {person.email}
       </h4>
@@ -40,7 +48,6 @@ export default function MyFirstComponent() {
     </div>
   );
 }
-
 
 function sayHello() {
   alert("hello");
