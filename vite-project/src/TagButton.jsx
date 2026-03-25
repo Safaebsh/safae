@@ -1,10 +1,15 @@
 import "./TagButtonStyle.css";
 
-export default function TagButton({title ="No title" , children}) {
+export default function TagButton({title  , children}) {
+/*  if (title == null || title == ""){
+    return null ;
+  }*/
   return (
-    <button className="tagButton">
+    <div>
+    {title == null || title == "" ? (<div></div>): <button className="tagButton">
       {title}
       {children}
-    </button>
+    </button>}
+    </div>
   );
 }

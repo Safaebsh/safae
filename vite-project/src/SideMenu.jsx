@@ -23,6 +23,7 @@ export default function SideMenu() {
         <span>💡</span>
       </TagButton>
       <TagButton title="Recommended" />
+      <TagButton title="this is a test if i delete text  il vas desactiver si je garde le texte le boutton  iccan see he button " />
     </div>
   );
 }
