@@ -1,13 +1,13 @@
-export default function Post(){
+export default function Post({postName="No title" , postBody="No Body"}){
     return(
         <div  style={{padding:"10px" ,
             border:"solid teal 5px",
             margin:"25px",
             
         }}> 
-            <h2>This is the Post Title</h2>
+            <h2>{postName}</h2>
             <hr />
-            <p>This is the post body</p>
+            <p>{postBody}</p>
         </div>
     );
 }

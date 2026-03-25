@@ -12,7 +12,7 @@ import Article from './Article.jsx'
 import TagButton from './TagButton.jsx'
 function App() {
   const [count, setCount] = useState(0)
-
+{/*}
 const firstArticle =`sdfsffsghdh
 ggggggggdflsdfmsldojffsodfjgggggggggdflsdfmsldojffsodfj
 gggggggggdflsdfmsldojffsodfjgggggggggdflsdfmsldojffsodfjgggggggggdflsdfmsldojffsodfj`
@@ -20,48 +20,70 @@ gggggggggdflsdfmsldojffsodfjgggggggggdflsdfmsldojffsodfjgggggggggdflsdfmsldojffs
 const secondArticle =`sdslikhpodsif sqljqgfpidsfhbcnsd cfmdsfihspdifhsdnf
 q dqkshfqdsfousdfb^fdqfbujdsbcnq 
 fqdifdfhiuqdfhqpifhdsifhsfpi`
-
+*/}
 
   return (
     <div className="App">
-
+{/*
 <Article content={firstArticle} PersonName="Ahmed" email="ahmed@gmail.com" loca="Casablanca"> <h1>Hello world</h1> </Article>
 <Article content={secondArticle} PersonName="sousou"  email="sousou@gmail.com" loca="Oujda"><div style={{backgroundColor:"purple"}}>fdfgdfsgdf</div></Article>
 <Article  PersonName="omar"  email="omar@gmail.com" loca="rabat"><h5>This is the content </h5> <hr /><hr /></Article>
-
+*/}
 
 
 
 
       {/* HEADER 
-      <Header />
+      <Header />*/}
 
       <div style={{ display:"flex", justifyContent: "center" }}>
 
-        {/* POSTS & SIDEMENU CONTAINER 
+        {/* POSTS & SIDEMENU CONTAINER */}
         <div style={{ display: "flex", width:"60%" }}>
 
-          {/* POSTS CONTAINER 
+          {/* POSTS CONTAINER */}
           <div style={{ width: "70%" }}>
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-            <Post />
-          </div>
-          {/* ===== END POSTS CONTAINER ===== 
+          <Post 
+  postName="This is a practice props" 
+  postBody="This is a body where I can create a description about a title." 
+/>
 
-          {/* SIDEMENU CONTAINER 
+<Post 
+  postName="React Basics" 
+  postBody="Understanding components, props, and state in React is essential." 
+/>
+
+<Post 
+  postName="Digital Marketing" 
+  postBody="Learn how SEO and social media can boost your business visibility." 
+/>
+
+<Post 
+  postName="UI/UX Design" 
+  postBody="A good design improves user experience and increases engagement." 
+/>
+
+<Post 
+  postName="Artificial Intelligence" 
+  postBody="AI is transforming industries like healthcare and communication." 
+/>
+
+<Post 
+  postName="Web Development" 
+  postBody="Frontend and backend technologies work together to build websites." 
+/>
+
+
+          </div>
+          {/* ===== END POSTS CONTAINER ===== */}
+
+          {/* SIDEMENU CONTAINER */}
           <div style={{ width: "30%" }}>
             <SideMenu />
           </div>
 
         </div>
       </div>
-*/}
     </div>
   )
 }

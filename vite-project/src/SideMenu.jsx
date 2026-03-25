@@ -7,10 +7,22 @@ export default function SideMenu() {
         border: "solid teal 5px"
       }}
     >
-      <TagButton />
-      <TagButton />
-      <TagButton />
-      <TagButton />
+      <TagButton title="Most Read" > <div>
+        <span>
+          🚀🚀🚀🚀🚀
+        </span>
+      </div>
+      </TagButton>
+      <TagButton title="Trending" >
+        <div>
+          <img style={{width:"100%", height:"50%"}} src="https://imgs.search.brave.com/XlnwOZNk_kpCoM56CZ9t8y-iNQIhq0KwmU7k3fd-SAM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saDMu/Z29vZ2xldXNlcmNv/bnRlbnQuY29tL1FY/eXROSEZIRmdJSHJ5/QzdNaDBGYklnWUtI/TnJNT0RrdnpRVDBp/SVYzdXUwQzlVdDlM/TklNNWY1aWN3eFQ5/cU1Td1lJaVIySGFC/QjQ1UzFuVzVxRGF4/S2F5d0tqYjJUc0U0/TE1CbU8tbE1ydlhP/cTRhNk09dzE0NDAt/aDgxMC1uLW51" alt="" />
+        </div>
+      </TagButton>
+      <TagButton title="New" >
+        <h3> Click Here</h3>
+        <span>💡</span>
+      </TagButton>
+      <TagButton title="Recommended" />
     </div>
   );
 }
