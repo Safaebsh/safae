@@ -19,6 +19,8 @@ import Post from './Post.jsx'
 import Article from './Article.jsx'
 import TagButton from './TagButton.jsx'
 import MyButton from './MyButton.jsx'
+import MyInput from './MyInput.jsx'
+
 
 
 
@@ -94,7 +96,9 @@ function App() {
   // ================= RENDU JSX =================
   return (
     <div className="App">
-{/*===========State=========*/}
+      {/*===========State=== with input======*/}
+<MyInput/>
+{/*===========State== button change name=======*/}
 <MyButton/>
       {/* ================= LISTE DES TASKS ================= */}
       <div>
