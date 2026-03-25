@@ -20,128 +20,121 @@ import TagButton from './TagButton.jsx'
 // Composant principal App
 function App() {
 
-  // State (non utilisé ici mais exemple)
+  // Exemple de state (compteur non utilisé ici)
   const [count, setCount] = useState(0)
 
-  // Variable pour afficher ou non le menu
+  // Variable pour afficher ou non le menu latéral
   const showCategories = true;
 
-  // Données de test pour les articles
+  // ================= ARTICLES (Données de test) =================
   const firstArticle = `sdfsffsghdhggggggggd`
   const secondArticle = `fqdifdfhiuqdfhqpifhdsifhsfpi`
 
-const tasks = [
-  { id: 1, title: "doing my homework" },
-  { id: 2, title: "preparing my pfe" },
-  { id: 3, title: "reading a book" },
-  { id: 4, title: "learning react" },
-]
+  // ================= TASKS (tableau d'objets) =================
+  const tasks = [
+    { id: 1, title: "doing my homework" },
+    { id: 2, title: "preparing my pfe" },
+    { id: 3, title: "reading a book" },
+    { id: 4, title: "learning react" },
+  ]
 
- const myTasksList = tasks.map((task, index) => {
-    return (<div style={{background:"orange"}}key={task.id}>
-<h2>{task.title}</h2>
-    </div>);
+  // ================= MAP (boucle pour afficher les tâches) =================
+  const myTasksList = tasks.map((task, index) => {
+    return (
+      // Chaque élément doit avoir un key unique
+      <div style={{ background: "orange" }} key={task.id}>
+        <h2>{task.title}</h2>
+      </div>
+    );
   })
 
+  //=========
+  const posts = [  
+    
+  {
+    id: 1,
+    postName: "React Basics",
+    postBody: "Learn the fundamentals of React like components, props, and state."
+  },
+  {
+    id: 2,
+    postName: "Digital Marketing",
+    postBody: "SEO and social media strategies help businesses grow online."
+  },
+  {
+    id: 3,
+    postName: "UI/UX Design",
+    postBody: "Good design improves user experience and increases engagement."
+  },
+  {
+    id: 4,
+    postName: "Artificial Intelligence",
+    postBody: "AI is transforming industries like healthcare and communication."
+  },
+  {
+    id: 5,
+    postName: "Web Development",
+    postBody: "Frontend and backend work together to build modern websites."
+  }
+];
+ const postsList = posts.map((post) =>{
   return (
-    // Conteneur principal
+    <Post key={post.id} postName={post.postName}/>
+  );
+ })
+  
+  return (
     <div className="App">
 
+      {/* ================= LISTE DES TASKS ================= */}
       <div>
         <ul>
+          {/* Affichage dynamique des tâches */}
           {myTasksList}
         </ul>
       </div>
 
-
-      {/* ================= ARTICLES (désactivés) ================= */}
-      {/*
-      Exemple d'utilisation du composant Article avec props + children
-
-      <Article content={firstArticle} PersonName="Ahmed" email="ahmed@gmail.com" loca="Casablanca"> 
-        <h1>Hello world</h1> 
-      </Article>
-
-      <Article content={secondArticle} PersonName="sousou" email="sousou@gmail.com" loca="Oujda">
-        <div style={{backgroundColor:"purple"}}>fdfgdfsgdf</div>
-      </Article>
-
-      <Article PersonName="omar" email="omar@gmail.com" loca="rabat">
-        <h5>This is the content </h5> 
-        <hr /><hr />
-      </Article>
-      */}
-
-      {/* ================= HEADER (désactivé) ================= */}
-      {/* <Header /> */}
+      {/* ================= HEADER ================= */}
+      <Header />
 
       {/* ================= CONTAINER GLOBAL ================= */}
-      {/*<div style={{ display:"flex", justifyContent: "center" }}>
+      <div style={{ display:"flex", justifyContent: "center" }}>
 
         {/* Conteneur principal (posts + sidebar) */}
-       {/* <div style={{ display: "flex", width:"60%" }}>
+        <div style={{ display: "flex", width:"60%" }}>
 
           {/* ================= POSTS ================= */}
-         {/* <div style={{ width: "70%" }}>
+          <div style={{ width: "70%" }}>
 
-            {/* Chaque Post reçoit des props */}
-           {/* <Post 
-              postName="This is a practice props" 
-              postBody="This is a body where I can create a description about a title." 
-            />
-
-            <Post 
-              postName="React Basics" 
-              postBody="Understanding components, props, and state in React is essential." 
-            />
-
-            <Post 
-              postName="Digital Marketing" 
-              postBody="Learn how SEO and social media can boost your business visibility." 
-            />
-
-            <Post 
-              postName="UI/UX Design" 
-              postBody="A good design improves user experience and increases engagement." 
-            />
-
-            <Post 
-              postName="Artificial Intelligence" 
-              postBody="AI is transforming industries like healthcare and communication." 
-            />
-
-            <Post 
-              postName="Web Development" 
-              postBody="Frontend and backend technologies work together to build websites." 
-            />
-
+            {postsList}
           </div>
           {/* ===== FIN POSTS ===== */}
 
           {/* ================= SIDEMENU ================= */}
-          {/*<div style={{ width: "30%" }}>
+          <div style={{ width: "30%" }}>
 
             {/* On passe la variable showCategories en props */}
-            {/*<AppSideMenu showCategories={showCategories} />
+            <AppSideMenu showCategories={showCategories} />
 
           </div>
 
         </div>
-      </div>*/}
+      </div>
+
     </div>
   )
 }
 
 /* ================= SIDEMENU COMPONENT ================= */
 
-// Composant pour afficher ou non le menu
+// Composant qui décide d'afficher ou non le menu
 function AppSideMenu(props){
 
   // Si showCategories = true → afficher SideMenu
   if(props.showCategories === true){
     return <SideMenu />;
   } 
-  // Sinon → ne rien afficher (null)
+  // Sinon → ne rien afficher
   else {
     return null;
   }
