@@ -20,7 +20,7 @@ import Article from './Article.jsx'
 import TagButton from './TagButton.jsx'
 import MyButton from './MyButton.jsx'
 import MyInput from './MyInput.jsx'
-
+import MyForm  from'./MyForm.jsx'
 
 
 
@@ -96,6 +96,12 @@ function App() {
   // ================= RENDU JSX =================
   return (
     <div className="App">
+
+{/*===========State with from======*/}
+<div style={{paddingTop:"100px"}}><MyForm/></div>
+
+      <br /><br /><br /><br /><br />
+
       {/*===========State=== with input======*/}
 <MyInput/>
 {/*===========State== button change name=======*/}
